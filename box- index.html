@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<style>
+  .box1{
+    background-color: rgb(241, 241, 52);
+    width: 200px;
+    height: 200px;
+    position: absolute;
+    margin: 90px ;
+    z-index: 1;
+  }
+
+  .box2{
+    background-color: rgb(4, 56, 4);
+    width: 200px;
+    height: 200px;
+    position: relative;
+    top: 135px;
+    left: 140px;
+    z-index: 2;
+  }
+
+  img{
+    width: 150px;
+    height: 150px;
+    bottom: 75%;
+    float: left;
+    position: fixed;
+    z-index: 2;
+    border: 2px;
+    
+  }
+  p{
+    clear: both;
+  }
+ 
+
+
+</style>
+<body>
+  <div class="box1"></div>
+  <div class="box2"></div>
+   <img src="./img/profile.png" alt="">
+   <p>This text appears below the floated image because of clear</p>
+
+
+
+    
+   </div>
+</body>
+</html>
+      
